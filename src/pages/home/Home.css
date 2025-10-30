@@ -1,0 +1,11 @@
+body {
+  background-image: url(../../assets/wallpaper4.jpg);
+  background-size: 450px 450px;
+  background-repeat: repeat;
+  background-color: #ECEBDE;
+}
+
+.title {
+  margin-top: 140px;
+  text-align: center;
+}
